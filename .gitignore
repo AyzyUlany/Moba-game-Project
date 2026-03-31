@@ -1,0 +1,16 @@
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+*.log
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.opendb
+*.VC.db
+*.bak
+*.swp
+*.user
+*.tmp
